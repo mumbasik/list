@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+.App {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+form,
+.edit-box {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+form input,
+.edit-box input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+form input:focus,
+.edit-box input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+form button,
+.edit-box button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  background: #4a90e2;
+  color: white;
+  transition: background 0.2s;
+}
+
+form button:hover,
+.edit-box button:hover {
+  background: #357ab8;
+}
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+.users-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.info-card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.info-card h2 {
+  margin: 0 0 10px;
+  color: #4a90e2;
+}
+
+.info-card p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.card-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.card-actions button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* Edit */
+.card-actions .edit-btn {
+  background: #ffc107;
+  color: #333;
+}
+
+.card-actions .edit-btn:hover {
+  background: #e0a800;
+}
+
+/* Remove */
+.card-actions .remove-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.card-actions .remove-btn:hover {
+  background: #b52a37;
+}
